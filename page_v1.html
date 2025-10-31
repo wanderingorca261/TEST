@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>精选书籍下载</title>
+    <style>
+        /* 全局样式重置 */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f5f5f5;
+        }
+        
+        /* 主题栏样式 */
+        .header {
+            background: linear-gradient(135deg, #e74c3c 0%, #c0392b 100%);
+            color: white;
+            text-align: center;
+            padding: 3rem 1rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 1rem;
+            font-weight: 700;
+        }
+        
+        .header p {
+            font-size: 1.2rem;
+            max-width: 800px;
+            margin: 0 auto;
+            opacity: 0.9;
+        }
+        
+        /* 书籍容器样式 */
+        .books-container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 1rem;
+        }
+        
+        /* 书籍网格布局 */
+        .books-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 2rem;
+            margin-bottom: 3rem;
+        }
+        
+        /* 单个书籍条目样式 */
+        .book-item {
+            background-color: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .book-item:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 24px rgba(0, 0, 0, 0.12);
+        }
+        
+        .book-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-bottom: 1px solid #eee;
+        }
+        
+        .book-info {
+            padding: 1.5rem;
+            flex-grow: 1;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        .book-title {
+            font-size: 1.3rem;
+            font-weight: 600;
+            margin-bottom: 0.5rem;
+            color: #2d3748;
+        }
+        
+        .book-description {
+            color: #718096;
+            margin-bottom: 1.5rem;
+            flex-grow: 1;
+        }
+        
+        .download-btn {
+            display: inline-block;
+            background-color: #e74c3c;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 500;
+            text-align: center;
+            transition: background-color 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+        
+        .download-btn:hover {
+            background-color: #c0392b;
+        }
+        
+        /* 响应式设计 */
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 2rem;
+            }
+            
+            .header p {
+                font-size: 1rem;
+            }
+            
+            .books-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+                gap: 1.5rem;
+            }
+        }
+        
+        @media (max-width: 480px) {
+            .header {
+                padding: 2rem 1rem;
+            }
+            
+            .header h1 {
+                font-size: 1.8rem;
+            }
+            
+            .books-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- 主题栏 -->
+    <header class="header">
+        <h1>精选电子书籍下载</h1>
+        <p>探索我们精心挑选的各类优质电子书，涵盖文学、科学、技术、艺术等多个领域，让知识触手可及</p>
+    </header>
+    
+    <!-- 书籍展示区域 -->
+    <div class="books-container">
+        <div class="books-grid">
+            <!-- 书籍条目 1 -->
+            <div class="book-item">
+                <img src="https://picsum.photos/seed/book1/600/400" alt="编程艺术" class="book-image">
+                <div class="book-info">
+                    <h3 class="book-title">编程艺术：深入理解计算机科学</h3>
+                    <p class="book-description">本书从基础概念到高级应用，全面讲解计算机科学的核心原理和编程技巧。</p>
+                    <a href="#" class="download-btn">立即下载</a>
+                </div>
+            </div>
+            
+            <!-- 书籍条目 2 -->
+            <div class="book-item">
+                <img src="https://picsum.photos/seed/book2/600/400" alt="人工智能入门" class="book-image">
+                <div class="book-info">
+                    <h3 class="book-title">人工智能入门：原理与实践</h3>
+                    <p class="book-description">从零开始学习人工智能的基础理论，掌握机器学习和深度学习的实用技能。</p>
+                    <a href="#" class="download-btn">立即下载</a>
+                </div>
+            </div>
+            
+            <!-- 书籍条目 3 -->
+            <div class="book-item">
+                <img src="https://picsum.photos/seed/book3/600/400" alt="设计思维" class="book-image">
+                <div class="book-info">
+                    <h3 class="book-title">设计思维：创新解决问题的方法</h3>
+                    <p class="book-description">学习设计思维的核心流程和工具，提升创造力和问题解决能力。</p>
+                    <a href="#" class="download-btn">立即下载</a>
+                </div>
+            </div>
+            
+            <!-- 书籍条目 4 -->
+            <div class="book-item">
+                <img src="https://picsum.photos/seed/book4/600/400" alt="数据科学导论" class="book-image">
+                <div class="book-info">
+                    <h3 class="book-title">数据科学导论：从统计学到机器学习</h3>
+                    <p class="book-description">全面介绍数据科学的理论基础和实践方法，助力数据分析和决策。</p>
+                    <a href="#" class="download-btn">立即下载</a>
+                </div>
+            </div>
+            
+            <!-- 书籍条目 5 -->
+            <div class="book-item">
+                <img src="https://picsum.photos/seed/book5/600/400" alt="区块链技术" class="book-image">
+                <div class="book-info">
+                    <h3 class="book-title">区块链技术：原理与应用开发</h3>
+                    <p class="book-description">深入理解区块链的底层技术，学习智能合约开发和去中心化应用构建。</p>
+                    <a href="#" class="download-btn">立即下载</a>
+                </div>
+            </div>
+            
+            <!-- 书籍条目 6 -->
+            <div class="book-item">
+                <img src="https://picsum.photos/seed/book6/600/400" alt="网络安全基础" class="book-image">
+                <div class="book-info">
+                    <h3 class="book-title">网络安全基础：保护数字资产</h3>
+                    <p class="book-description">学习网络安全的核心概念和防护策略，保障个人和企业的数字安全。</p>
+                    <a href="#" class="download-btn">立即下载</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
